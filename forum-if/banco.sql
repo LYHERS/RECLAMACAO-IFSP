@@ -1,0 +1,25 @@
+CREATE DATABASE IF NOT EXISTS forum_if;
+USE forum_if;
+
+DROP TABLE IF EXISTS reclamacoes;
+DROP TABLE IF EXISTS alunos;
+
+CREATE TABLE alunos (
+    bv VARCHAR(20) NOT NULL PRIMARY KEY,
+    senha VARCHAR(50) NOT NULL
+);
+
+INSERT INTO alunos (bv, senha) VALUES ('BV23497', 'ifsp2026');
+INSERT INTO alunos (bv, senha) VALUES ('BV12345', 'ifsp2026');
+
+CREATE TABLE reclamacoes (
+    id INT NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    nome VARCHAR(100),
+    bv VARCHAR(20) NOT NULL,
+    anonimo INT NOT NULL DEFAULT 0,
+    categoria VARCHAR(30) NOT NULL,
+    nota INT NOT NULL,
+    texto TEXT NOT NULL,
+    status VARCHAR(20) NOT NULL DEFAULT 'Pendente',
+    data_envio DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP
+);

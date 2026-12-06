@@ -1,0 +1,132 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eef2ee;
+    color: #333333;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+h1 {
+    color: #2e7d32;
+    border-bottom: 3px solid #2e7d32;
+    padding-bottom: 10px;
+}
+
+h2 {
+    color: #1b5e20;
+}
+
+a {
+    color: #2e7d32;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #1b5e20;
+}
+
+form {
+    background-color: white;
+    padding: 25px;
+    width: 400px;
+    border-radius: 8px;
+    box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+input, select, textarea {
+    width: 100%;
+    box-sizing: border-box;
+    margin-top: 5px;
+    padding: 8px;
+    border: 1px solid #aaaaaa;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: #2e7d32;
+    outline: none;
+}
+
+button {
+    background-color: #2e7d32;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin-top: 15px;
+    border-radius: 4px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1b5e20;
+}
+
+#filtroCategoria, #filtroStatus {
+    width: 300px;
+}
+
+table {
+    background-color: white;
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+th, td {
+    border: 1px solid #cccccc;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #2e7d32;
+    color: white;
+}
+
+tr:hover {
+    background-color: #f1f8f1;
+}
+
+td select {
+    width: auto;
+    margin-top: 8px;
+}
+
+td button {
+    margin-top: 0;
+    padding: 6px 12px;
+    background-color: #c62828;
+}
+
+td button:hover {
+    background-color: #8e0000;
+}
+
+.status {
+    color: white;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 13px;
+}
+
+.pendente {
+    background-color: #c62828;
+}
+
+.andamento {
+    background-color: #ef6c00;
+}
+
+.concluida {
+    background-color: #2e7d32;
+}
