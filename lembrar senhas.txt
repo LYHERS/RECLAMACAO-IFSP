@@ -1,0 +1,8 @@
+
+http://localhost/forum-if/login.php
+
+INSERT INTO alunos (bv, senha) VALUES ('BV23497', 'ifsp2026');
+INSERT INTO alunos (bv, senha) VALUES ('BV12345', 'ifsp2026');
+
+$bv_certo = "BV00001";
+$senha_certa = "diretoria2026";
